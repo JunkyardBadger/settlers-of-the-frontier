@@ -1,15 +1,15 @@
 {
-  "version": "2.3.6",
+  "version": "2.3.7",
   "web": {
     "url": "https://junkyardbadger.github.io/settlers-of-the-frontier/"
   },
   "apk": {
-    "versionCode": 11,
-    "versionName": "2.3.6",
+    "versionCode": 12,
+    "versionName": "2.3.7",
     "url": "https://junkyardbadger.github.io/settlers-of-the-frontier/settlers-of-the-frontier.apk"
   },
   "windows": {
-    "version": "2.3.6",
+    "version": "2.3.7",
     "url": "https://junkyardbadger.github.io/settlers-of-the-frontier/settlers-of-the-frontier-windows.exe"
   }
 }
